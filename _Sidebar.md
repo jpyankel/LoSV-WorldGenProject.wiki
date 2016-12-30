@@ -1,5 +1,5 @@
 # Design
-[World Generation Method]()
+[World Generation Method](https://github.com/JYandev/LoSV-WorldGenProject/wiki/World-Generation-Method)
 
 # API
 [ZoneData]()

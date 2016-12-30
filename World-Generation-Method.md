@@ -6,6 +6,7 @@ The world has to keep track of a day/night cycle.
 The world needs a name identifier for save data purposes.
 The world must track all players' last positions before disconnecting.
 
+## Procedure
 The basic list of steps we will take to generate a world with these requirements is:
 1. Create a new 2D List of Zones.
 2. Pick random starting points for each ZoneType.

@@ -8,9 +8,9 @@ The world must track all players' last positions before disconnecting.
 
 ## Procedure
 The basic list of steps we will take to generate a world with these requirements is:
-1. Create a new 2D List of Zones.
-2. Pick random starting points for each ZoneType.
-3. Grow each of these ZoneTypes at their own respective priority and rate until all Zones have a defined ZoneType.
-4. Apply a randomized cutting of zones at the edges of the world to create a continental look.
-5. Assign StoryZones in their respective ZoneTypes.
-6. Fill in the rest of the Zones with FillerZones or UniqueZones based on ZoneType.
+ 1. Create a new 2D List of Zones.
+ 2. Pick random starting points for each ZoneType.
+ 3. Grow each of these ZoneTypes at their own respective priority and rate until all Zones have a defined ZoneType.
+ 4. Apply a randomized cutting of zones at the edges of the world to create a continental look.
+ 5. Assign StoryZones in their respective ZoneTypes.
+ 6. Fill in the rest of the Zones with FillerZones or UniqueZones based on ZoneType.

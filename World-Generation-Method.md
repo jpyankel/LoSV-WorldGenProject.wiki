@@ -1,4 +1,3 @@
-# World Generation Method
 The world is split up into several "biomes" called [ZoneTypes](). These ZoneTypes define what kind of [Zone]() can spawn in that location.
 
 ## World Requirements (for our project)

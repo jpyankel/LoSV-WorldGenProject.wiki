@@ -2,6 +2,7 @@
 
 # Design
 [World Generation Method](https://github.com/JYandev/LoSV-WorldGenProject/wiki/World-Generation-Method)
+[Resources, References, and Other Optimizations](https://github.com/JYandev/LoSV-WorldGenProject/wiki/Resources,-References,-and-Other-Optimizations)
 
 # API
 [ZoneData]()

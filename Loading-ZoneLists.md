@@ -15,7 +15,7 @@ You can modify the parameters of Resources.Load to better suit your folder struc
 ## Naming Format
 [Biome Name]_["Mandatory", "Filler", or "Unique"]
 
-The suffix used changes the functionality of that ZoneList when it is loaded; see [unfinishedpage]() for more specific definitions of these terms and their purposes.
+The suffix used changes the functionality of that ZoneList when it is loaded; see [Tile Suffixes](https://github.com/JYandev/LoSV-WorldGenProject/wiki/Tile-Suffixes) for more specific definitions of these terms and their purposes.
 
 ## Step by Step Creation of a new ZoneType ("Biome")
 Here is how to create and implement your own new ZoneType (Assuming you have prefabs for your new "biome"):

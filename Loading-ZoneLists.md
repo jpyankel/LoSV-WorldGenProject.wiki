@@ -1,4 +1,4 @@
-Loading ZoneLists is done through `Resources.Load()`. The example implementation is as follows:
+Loading ZoneLists can be done through `Resources.Load()`. The example implementation is as follows:
 
     private void Start () {
         foreach (ZoneType zType in zoneTypesList.zoneTypes) {
@@ -7,6 +7,8 @@ Loading ZoneLists is done through `Resources.Load()`. The example implementation
             uniqueZoneList.Add(zType, (ZoneList)(Resources.Load(zType.name + "_Unique") as ScriptableObject));
         }
     } 
+
+These references are then fed to the WorldManager.Generate() function.
 
 You can modify the parameters of Resources.Load to better suit your folder structure. However, if using the default implementation, remember to create ZoneLists with the naming format:
 
@@ -24,3 +26,8 @@ Here is how to create and implement your own new ZoneType (Assuming you have pre
   5. Name this ZoneList according to the naming format specified in the last section.
   6. Edit and add any prefabs you wish to the ZoneList you just named.
   7. Place this ZoneList in a folder called "Resources" at the root of "Assets" folder (e.g. "Assets/Resources").
+
+## Additional Notes
+The reason we have decided to use Resource.Load for our project is to help manage what zones we have loaded into memory at any point in time. By grouping and then loading specific containers of zones, we can better manage our memory usage.
+
+For your custom implementation, you do not have to use Resources.Load at all; in fact, you could simply reference the prefabs in each of your ZoneLists, and then assign the ZoneLists to be read by your implementation directly via inspector.

@@ -5,4 +5,4 @@
 [Resources, References, and Other Optimizations](https://github.com/JYandev/LoSV-WorldGenProject/wiki/Resources,-References,-and-Other-Optimizations)
 
 # Custom Implementation Tips
-[ZoneData]()
+[Loading ZoneLists](https://github.com/JYandev/LoSV-WorldGenProject/wiki/Loading-ZoneLists)

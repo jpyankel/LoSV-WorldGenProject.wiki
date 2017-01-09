@@ -4,6 +4,7 @@ Tile suffixes are the naming convention the default implementation uses when sea
 * _Unique
 
 In the Default Implementation, ZoneLists are named by the following naming convention:
+
 [Biome Name]_["Mandatory", "Filler", or "Unique"]
 
 A Resources folder filled with ZoneLists might often look like this:
